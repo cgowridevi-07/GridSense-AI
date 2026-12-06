@@ -1,0 +1,32 @@
+
+# Python environment
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Jupyter files
+.ipynb_checkpoints/
+
+# IDE settings
+.vscode/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Temporary files
+*.log
+.DS_Store
+Thumbs.db
+
+# Temporary Python files
+.pytest_cache/
+
+# Keep project folders
+!data/
+!models/
+!outputs/
+!src/
+
+data/household_power_consumption.txt
